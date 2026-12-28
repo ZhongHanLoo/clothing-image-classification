@@ -1,10 +1,9 @@
 [project]
 name = "clothing-image-classification"
 version = "0.1.0"
-description = "Clothing image classification - ML Zoomcamp project (Modules 8-10)"
+description = "Clothing image classification - ML Zoomcamp project (Module 8)"
 requires-python = ">=3.12"
 dependencies = [
-    "keras-image-helper>=0.0.2",
     "numpy==2.5.5",
     "onnx>=1.24.0",
     "pillow==12.1.0",
@@ -17,6 +16,7 @@ dev = [
     "ipykernel==7.4.0",
     "jupyter==1.1.1",
     "matplotlib==3.11.2",
+    "onnxruntime==1.32.0",
 ]
 
 [[tool.uv.index]]
