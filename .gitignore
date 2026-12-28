@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+clothing-dataset-small/
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
